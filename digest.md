@@ -1,32 +1,13 @@
-# New jobs · 2026-12-04
+# New jobs · 2026-12-05
 
-10 total.
+2 total.
 
-## ⭐ Explicitly new grad / entry level (3)
+## Other engineering roles (2)
 
-- [Airframe Build Engineer (Early Career)](https://jobs.ashbyhq.com/Astro-Mechanica/ae3bd675-ad9d-4980-a1f5-56c3f1a6448a) — **astro-mechanica**  
+- [Software Engineer, Safety Data Flywheel](https://jobs.ashbyhq.com/openai/cc51d660-e03a-498f-bd45-44525ba3dffa) — **openai**  
   San Francisco · 0d ago
-- [Software Engineer I, Backend](https://job-boards.greenhouse.io/affirm/jobs/8222697003) — **affirm**  
-  Remote US · 0d ago
-- [Data Infra Engineer, New Grad](https://job-boards.greenhouse.io/newsbreak/jobs/4728809006) — **newsbreak**  
-  Mountain View, California, United States · 2d ago
-
-## Other engineering roles (7)
-
-- [Systems Engineer, Fleet Infrastructure](https://jobs.ashbyhq.com/baseten/3911c239-deab-42e3-b435-eb983ffa11b4) — **baseten**  
-  San Francisco · 0d ago
-- [Software Engineer, Gap Year](https://jobs.ashbyhq.com/netic/4d3b7dba-bfca-45f1-867b-0b1a14e805a9) — **netic**  
-  San Francisco · 0d ago
-- [Machine Learning Engineer - 2](https://jobs.ashbyhq.com/parspec/e9838c57-5d46-4b98-a813-242e02c0e66b) — **parspec**  
-  Hybrid - San Mateo, California · 0d ago
-- [IT Systems Engineer](https://jobs.ashbyhq.com/thumbtack/d76c08fc-b3c7-4243-8510-2bdbf15a69fa) — **thumbtack**  
-  Remote, Ontario · 0d ago
-- [Frontend Chip Design Engineer](https://job-boards.greenhouse.io/anthropic/jobs/5500970008) — **anthropic**  
-  San Francisco, CA · 0d ago
-- [Software Engineer in Test ](https://jobs.smartrecruiters.com/intuitive/744000165329459) — **intuitive**  
-  Sunnyvale, us · 0d ago
-- [Machine Learning Engineer - Behavior Integration](https://jobs.lever.co/zoox/efea385b-ccc1-4f07-b0be-0e9c82bd7b07) — **zoox**  
-  Foster City, CA · 2d ago
+- [GTM Data Engineer](https://jobs.ashbyhq.com/parallel/b73a7d23-9901-4c28-aefc-67bca23e88e1) — **parallel**  
+  San Francisco or Palo Alto · 0d ago
 
 ---
 
@@ -123,8 +104,6 @@
 - `workday/advanceauto.wd5.myworkdayjobs.com|advanceauto|advanceexternalcareers` — HTTP 429
 - `workday/wvumedicine.wd1.myworkdayjobs.com|wvumedicine|WVUH` — HTTP 429
 - `workday/lifetime.wd1.myworkdayjobs.com|lifetime|lifetime` — HTTP 429
-- `workday/walmart.wd504.myworkdayjobs.com|walmart|Non-WorkdayInternal` — HTTP 429
-- `workday/walmart.wd504.myworkdayjobs.com|walmart|WalmartExternal` — HTTP 429
 - `workday/sentara.wd1.myworkdayjobs.com|sentara|SCS` — HTTP 429
 - `workday/mmc.wd1.myworkdayjobs.com|mmc|mmc` — HTTP 429
 - `workday/asmglobal.wd1.myworkdayjobs.com|asmglobal|careers` — HTTP 429
@@ -162,7 +141,6 @@
 - `workday/geisinger.wd5.myworkdayjobs.com|geisinger|geisingerexternal` — HTTP 429
 - `workday/flextronics.wd1.myworkdayjobs.com|flextronics|Careers` — HTTP 429
 - `workday/psu.wd1.myworkdayjobs.com|psu|PSU_Staff` — HTTP 429
-- `workday/imh.wd108.myworkdayjobs.com|imh|IntermountainCareers` — HTTP 429
 - `workday/ms.wd5.myworkdayjobs.com|ms|external` — HTTP 429
 - `workday/rochester.wd5.myworkdayjobs.com|rochester|UR_Staff` — HTTP 429
 - `workday/danaher.wd1.myworkdayjobs.com|danaher|danaherjobs` — HTTP 429
@@ -170,13 +148,10 @@
 - `workday/usbank.wd1.myworkdayjobs.com|usbank|US_Bank_Careers` — HTTP 429
 - `workday/pwc.wd3.myworkdayjobs.com|pwc|Global_Campus_Careers` — HTTP 429
 - `workday/blueorigin.wd5.myworkdayjobs.com|blueorigin|blueorigin` — HTTP 429
-- `workday/livenation.wd503.myworkdayjobs.com|livenation|LNExternalSite` — HTTP 429
-- `workday/rbc.wd3.myworkdayjobs.com|rbc|rbcglobal1` — HTTP 429
 - `workday/multicare.wd1.myworkdayjobs.com|multicare|multicare` — HTTP 429
 - `workday/otis.wd5.myworkdayjobs.com|otis|rec_ext_gateway` — HTTP 429
 - `workday/magna.wd3.myworkdayjobs.com|magna|Magna` — HTTP 429
 - `workday/rrhs.wd5.myworkdayjobs.com|rrhs|RRH` — HTTP 429
-- `workday/maersk.wd3.myworkdayjobs.com|maersk|maersk_careers` — HTTP 429
 - `workday/verizon.wd12.myworkdayjobs.com|verizon|verizon-careers` — HTTP 429
 - `workday/att.wd1.myworkdayjobs.com|att|ATTGeneral` — HTTP 429
 - `workday/astrazeneca.wd3.myworkdayjobs.com|astrazeneca|Careers` — HTTP 429
@@ -185,7 +160,6 @@
 - `workday/roche.wd3.myworkdayjobs.com|roche|roche-ext` — HTTP 429
 - `workday/daveandbusters.wd1.myworkdayjobs.com|daveandbusters|dave_and_busters_careers` — HTTP 429
 - `workday/hpe.wd5.myworkdayjobs.com|hpe|acjobsite` — HTTP 429
-- `workday/jeffersonhealth.wd5.myworkdayjobs.com|jeffersonhealth|ThomasJeffersonExternal` — HTTP 429
 - `workday/vfc.wd5.myworkdayjobs.com|vfc|vfc_careers` — HTTP 429
 - `workday/statestreet.wd1.myworkdayjobs.com|statestreet|Global` — HTTP 429
 - `workday/airliquidehr.wd3.myworkdayjobs.com|airliquidehr|AirLiquideExternalCareer` — HTTP 429
@@ -195,7 +169,6 @@
 - `workday/mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers` — HTTP 429
 - `workday/gdit.wd5.myworkdayjobs.com|gdit|external_career_site` — HTTP 429
 - `workday/kyndryl.wd5.myworkdayjobs.com|kyndryl|KyndrylProfessionalCareers` — HTTP 429
-- `workday/nordstrom.wd501.myworkdayjobs.com|nordstrom|nordstrom_careers` — HTTP 429
 - `workday/campingworld.wd5.myworkdayjobs.com|campingworld|Jobs` — HTTP 429
 - `workday/abbott.wd5.myworkdayjobs.com|abbott|abbottcareers2` — HTTP 429
 - `workday/bmo.wd3.myworkdayjobs.com|bmo|External` — HTTP 429
@@ -216,7 +189,6 @@
 - `workday/fifththird.wd5.myworkdayjobs.com|fifththird|53careers` — HTTP 429
 - `workday/analogdevices.wd1.myworkdayjobs.com|analogdevices|External` — HTTP 429
 - `workday/gehc.wd5.myworkdayjobs.com|gehc|GEHC_ExternalSite` — HTTP 429
-- `workday/philips.wd3.myworkdayjobs.com|philips|jobs-and-careers` — HTTP 429
 - `workday/interpublic.wd5.myworkdayjobs.com|interpublic|omc` — HTTP 429
 - `workday/motorolasolutions.wd5.myworkdayjobs.com|motorolasolutions|Careers` — HTTP 429
 - `workday/kone.wd3.myworkdayjobs.com|kone|careers` — HTTP 429
@@ -236,7 +208,6 @@
 - `workday/carters.wd1.myworkdayjobs.com|carters|CartersCareers` — HTTP 429
 - `workday/zeissgroup.wd3.myworkdayjobs.com|zeissgroup|External` — HTTP 429
 - `workday/heinz.wd1.myworkdayjobs.com|heinz|KraftHeinz_Careers` — HTTP 429
-- `workday/marmon.wd501.myworkdayjobs.com|marmon|Marmon_Careers` — HTTP 429
 - `workday/adobe.wd5.myworkdayjobs.com|adobe|external_experienced` — HTTP 429
 - `workday/nxp.wd3.myworkdayjobs.com|nxp|careers` — HTTP 429
 - `workday/essentiahealth.wd1.myworkdayjobs.com|essentiahealth|Essentia_Health` — HTTP 429
@@ -394,7 +365,6 @@
 - `workday/mydpr.wd5.myworkdayjobs.com|mydpr|11212017` — HTTP 429
 - `workday/icf.wd5.myworkdayjobs.com|icf|icfexternal_career_site` — HTTP 429
 - `workday/onelineage.wd1.myworkdayjobs.com|onelineage|external` — HTTP 429
-- `workday/applied.wd501.myworkdayjobs.com|applied|applied` — HTTP 429
 - `workday/niagarawater.wd5.myworkdayjobs.com|niagarawater|niagara` — HTTP 429
 - `workday/northeastern.wd1.myworkdayjobs.com|northeastern|careers` — HTTP 429
 - `workday/oumedicine.wd5.myworkdayjobs.com|oumedicine|OUHealthCareers` — HTTP 429
@@ -415,7 +385,6 @@
 - `workday/gsknch.wd3.myworkdayjobs.com|gsknch|GSKCareers` — HTTP 429
 - `workday/alcon.wd5.myworkdayjobs.com|alcon|careers_alcon` — HTTP 429
 - `workday/lplfinancial.wd1.myworkdayjobs.com|lplfinancial|External` — HTTP 429
-- `workday/mcw.wd503.myworkdayjobs.com|mcw|ExternalCareers` — HTTP 429
 - `workday/travelers.wd5.myworkdayjobs.com|travelers|External` — HTTP 429
 - `workday/fox.wd1.myworkdayjobs.com|fox|Domestic` — HTTP 429
 - `workday/globusmedical.wd5.myworkdayjobs.com|globusmedical|GMED_Careers` — HTTP 429
@@ -424,7 +393,6 @@
 - `workday/nwis.wd12.myworkdayjobs.com|nwis|NW` — HTTP 429
 - `workday/tencent.wd1.myworkdayjobs.com|tencent|Tencent_Careers` — HTTP 429
 - `workday/curtisswright.wd1.myworkdayjobs.com|curtisswright|cw_external_career_site` — HTTP 429
-- `workday/rxo.wd501.myworkdayjobs.com|rxo|rxojobs` — HTTP 429
 - `workday/wisconsin.wd1.myworkdayjobs.com|wisconsin|UW_Madison` — HTTP 429
 - `workday/westlake.wd1.myworkdayjobs.com|westlake|westlake` — HTTP 429
 - `workday/equinix.wd1.myworkdayjobs.com|equinix|External` — HTTP 429
@@ -518,6 +486,7 @@
 - `workday/oregon.wd5.myworkdayjobs.com|oregon|sor_external_career_site` — HTTP 429
 - `workday/holmanautogroup.wd1.myworkdayjobs.com|holmanautogroup|HolmanEnterprisesCareers` — HTTP 429
 - `workday/conagrabrands.wd1.myworkdayjobs.com|conagrabrands|Careers_US` — HTTP 429
+- `workday/agiliti.wd5.myworkdayjobs.com|agiliti|careers` — HTTP 429
 - `workday/sarahbush.wd1.myworkdayjobs.com|sarahbush|sarahbush` — HTTP 429
 - `workday/pmpediatrics.wd5.myworkdayjobs.com|pmpediatrics|PMPeds` — HTTP 429
 - `workday/cmu.wd5.myworkdayjobs.com|cmu|cmu` — HTTP 429
@@ -526,6 +495,7 @@
 - `workday/rogersbh.wd1.myworkdayjobs.com|rogersbh|rbhcareer` — HTTP 429
 - `workday/littelfuse.wd1.myworkdayjobs.com|littelfuse|Littelfuse-Careers` — HTTP 429
 - `workday/thehartford.wd5.myworkdayjobs.com|thehartford|Careers_External` — HTTP 429
+- `workday/woodward.wd5.myworkdayjobs.com|woodward|woodward` — HTTP 429
 - `workday/clearwateranalytics.wd1.myworkdayjobs.com|clearwateranalytics|Clearwater_Analytics_Careers` — HTTP 429
 - `workday/pultegroup.wd1.myworkdayjobs.com|pultegroup|PGI` — HTTP 429
 - `workday/son.wd108.myworkdayjobs.com|son|NebraskaStateCareers` — HTTP 429
@@ -595,6 +565,7 @@
 - `workday/tencent.wd1.myworkdayjobs.com|tencent|OA_Huoshui_Platform` — HTTP 429
 - `workday/usventure.wd1.myworkdayjobs.com|usventure|usvexternal` — HTTP 429
 - `workday/sierraspace.wd1.myworkdayjobs.com|sierraspace|Sierra_Space_External_Career_Site` — HTTP 429
+- `workday/crowe.wd12.myworkdayjobs.com|crowe|external_careers` — HTTP 429
 - `workday/aksteel.wd1.myworkdayjobs.com|aksteel|careers` — HTTP 429
 - `workday/intactfc.wd3.myworkdayjobs.com|intactfc|intactfc` — HTTP 429
 - `workday/lazboy.wd1.myworkdayjobs.com|lazboy|lzbcareers` — HTTP 429
@@ -635,7 +606,6 @@
 - `workday/cai.wd5.myworkdayjobs.com|cai|computer_aid` — HTTP 429
 - `workday/aep.wd1.myworkdayjobs.com|aep|AEPCareerSite` — HTTP 429
 - `workday/valmet.wd103.myworkdayjobs.com|valmet|external` — HTTP 429
-- `workday/symbotic.wd504.myworkdayjobs.com|symbotic|Symbotic` — HTTP 429
 - `workday/pimco.wd1.myworkdayjobs.com|pimco|pimco-careers` — HTTP 429
 - `workday/franklintempleton.wd5.myworkdayjobs.com|franklintempleton|Primary-External-1` — HTTP 429
 - `workday/bestbuycanada.wd3.myworkdayjobs.com|bestbuycanada|BestBuyCA_Career` — HTTP 429
@@ -738,7 +708,6 @@
 - `workday/candescent.wd501.myworkdayjobs.com|candescent|Hiring` — HTTP 429
 - `workday/blackstone.wd1.myworkdayjobs.com|blackstone|bx_external_site` — HTTP 429
 - `workday/thinkbrg.wd5.myworkdayjobs.com|thinkbrg|BRG_External_Career_Site` — HTTP 429
-- `workday/toyota.wd503.myworkdayjobs.com|toyota|tmna` — HTTP 429
 - `workday/roberthalf.wd1.myworkdayjobs.com|roberthalf|protivitiexperiencedcareers` — HTTP 429
 - `workday/rbs.wd3.myworkdayjobs.com|rbs|rbs` — HTTP 429
 - `workday/procore.wd12.myworkdayjobs.com|procore|Procore_External_Careers` — HTTP 429
@@ -780,7 +749,6 @@
 - `workday/lnw.wd5.myworkdayjobs.com|lnw|lightwonderexternalcareers` — HTTP 429
 - `workday/hcpss.wd1.myworkdayjobs.com|hcpss|hcpss` — HTTP 429
 - `workday/cdw.wd5.myworkdayjobs.com|cdw|careers` — HTTP 429
-- `workday/boseallaboutme.wd503.myworkdayjobs.com|boseallaboutme|Bose_Careers` — HTTP 429
 - `workday/argonne.wd1.myworkdayjobs.com|argonne|Argonne_Careers` — HTTP 429
 - `workday/ameresco.wd5.myworkdayjobs.com|ameresco|Ameresco` — HTTP 429
 - `workday/healthfirst.wd1.myworkdayjobs.com|healthfirst|healthfirst` — HTTP 429
@@ -788,7 +756,6 @@
 - `workday/coorstek.wd1.myworkdayjobs.com|coorstek|CoorsTekCareers` — HTTP 429
 - `workday/brown.wd5.myworkdayjobs.com|brown|staff-careers-brown` — HTTP 429
 - `workday/biotechne.wd5.myworkdayjobs.com|biotechne|Biotechne` — HTTP 429
-- `workday/busey.wd503.myworkdayjobs.com|busey|busey` — HTTP 429
 - `workday/amesconstruction.wd12.myworkdayjobs.com|amesconstruction|ames` — HTTP 429
 - `workday/xenergy.wd5.myworkdayjobs.com|xenergy|X-energyUS` — HTTP 429
 - `workday/phinia.wd5.myworkdayjobs.com|phinia|PHINIA_Careers` — HTTP 429
@@ -973,17 +940,14 @@
 - `workday/nrel.wd5.myworkdayjobs.com|nrel|NLR` — HTTP 429
 - `workday/capri.wd1.myworkdayjobs.com|capri|jimmychoocareers` — HTTP 429
 - `workday/medimpact.wd5.myworkdayjobs.com|medimpact|medimpact` — HTTP 429
-- `workday/repsol.wd3.myworkdayjobs.com|repsol|Repsol` — HTTP 429
 - `workday/helenoftroy.wd503.myworkdayjobs.com|helenoftroy|Main_HoT` — HTTP 429
 - `workday/miqdigital.wd3.myworkdayjobs.com|miqdigital|MiQ_Careers` — HTTP 429
 - `workday/flutterbe.wd3.myworkdayjobs.com|flutterbe|FlutterInt_External` — HTTP 429
 - `workday/eosenergystorage.wd1.myworkdayjobs.com|eosenergystorage|eos` — HTTP 429
 - `workday/litera.wd12.myworkdayjobs.com|litera|Litera_Careers` — HTTP 429
-- `workday/azenta.wd1.myworkdayjobs.com|azenta|AzentaJobs` — HTTP 429
 - `workday/barnard.wd1.myworkdayjobs.com|barnard|Staff` — HTTP 429
 - `workday/charlottenc.wd12.myworkdayjobs.com|charlottenc|citgov` — HTTP 429
 - `workday/greenheckgroup.wd5.myworkdayjobs.com|greenheckgroup|external` — HTTP 429
-- `workday/btisolutions.wd12.myworkdayjobs.com|btisolutions|external` — HTTP 429
 - `workday/livenation.wd503.myworkdayjobs.com|livenation|TMExternalSite` — HTTP 429
 - `workday/creationtech.wd1.myworkdayjobs.com|creationtech|Creation` — HTTP 429
 - `workday/driscolls.wd5.myworkdayjobs.com|driscolls|driscolls` — HTTP 429
@@ -995,7 +959,6 @@
 - `workday/kla.wd1.myworkdayjobs.com|kla|AnnArbor` — HTTP 429
 - `workday/wfscorp.wd5.myworkdayjobs.com|wfscorp|wfscareers` — HTTP 429
 - `workday/mines.wd1.myworkdayjobs.com|mines|mines_careers` — HTTP 429
-- `workday/encore.wd1.myworkdayjobs.com|encore|externalnew` — HTTP 429
 - `workday/q2ebanking.wd5.myworkdayjobs.com|q2ebanking|Q2` — HTTP 429
 - `workday/woodmac.wd3.myworkdayjobs.com|woodmac|woodmaccareers` — HTTP 429
 - `workday/assetmark.wd5.myworkdayjobs.com|assetmark|AssetMark_Careers` — HTTP 429
@@ -1003,7 +966,6 @@
 - `workday/stevens.wd5.myworkdayjobs.com|stevens|External` — HTTP 429
 - `workday/vareximaging.wd103.myworkdayjobs.com|vareximaging|External_Career_Site` — HTTP 429
 - `workday/manulife.wd3.myworkdayjobs.com|manulife|MFCJH_adminJobs` — HTTP 429
-- `workday/veteransunited.wd1.myworkdayjobs.com|veteransunited|VUHL` — HTTP 429
 - `workday/bcbsaz.wd1.myworkdayjobs.com|bcbsaz|bcbsazcareers` — HTTP 429
 - `workday/hysteryale.wd1.myworkdayjobs.com|hysteryale|hyster-yalecareers` — HTTP 429
 - `workday/intuitive.wd1.myworkdayjobs.com|intuitive|irtc_careers` — HTTP 429
